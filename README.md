@@ -54,7 +54,7 @@ Get an Expedia property from its URL, including star rating, address and coordin
 | `hotel_url` | string | yes | Full Expedia hotel URL (e.g. https://www.expedia.com/Paris-Hotels-Novotel-Paris-Centre-Bercy.h9732.Hotel-Information). |
 | `location` | string | no | Two-letter country code to fetch the page from (default US). |
 
-**Response fields:** `hotel_id`, `name`, `url`, `star_rating`, `address`, `latitude`, `longitude`, `rating`, `tagline`, `description`, `about`, `amenities`, `policies`, `important_information`, `location`, `faqs`, `photo_count`, `photo_categories`, `photos`, `time_taken`, plus `_metadata`
+**Response fields:** `hotel_id`, `name`, `url`, `star_rating`, `address`, `latitude`, `longitude`, `rating`, `tagline`, `description`, `about`, `amenities`, `policies`, `important_information`, `location`, `faqs`, `photo_count`, `photo_categories`, `photos`, plus `_metadata`
 
 ```bash
 curl -X POST "https://api.dataguru.cc/api/v1/expedia/hotels/details" \
@@ -150,7 +150,6 @@ Values are type placeholders from the API's published schema, not real data.
       "description": "string"
     }
   ],
-  "time_taken": 0.0,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -183,7 +182,7 @@ Search Expedia for a destination and stay dates and get matching properties with
 | `location` | string | no | Two-letter country code to search from (default US). |
 | `query` | string | yes | Destination to search, e.g. "Singapore", "Paris, France" or "Times Square, New York". |
 
-**Response fields:** `search_parameters`, `destination`, `heading`, `results_summary`, `total_results`, `returned_results`, `time_taken`, `properties`, plus `_metadata`
+**Response fields:** `search_parameters`, `destination`, `heading`, `results_summary`, `total_results`, `returned_results`, `properties`, plus `_metadata`
 
 ```bash
 curl -X POST "https://api.dataguru.cc/api/v1/expedia/hotels/search" \
@@ -216,7 +215,6 @@ Values are type placeholders from the API's published schema, not real data.
   "results_summary": "string",
   "total_results": 0,
   "returned_results": 0,
-  "time_taken": 0.0,
   "properties": [
     {
       "position": 0,
