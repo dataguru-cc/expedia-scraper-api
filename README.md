@@ -2,14 +2,14 @@
 
 Scrape Expedia with a JSON API. This repo has working Python examples for DataGuru's Expedia scraper APIs: Expedia Hotel Details and Expedia Hotel Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0055 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Expedia APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Expedia Hotel Details](#expedia-hotel-details) | Get an Expedia property from its URL, including star rating, address and coordinates, guest rating and review count, description, amenities by category, policies and fees, nearby places, FAQs and photos. | $0.0022 | [https://dataguru.cc/apis/expedia-hotel-details/](https://dataguru.cc/apis/expedia-hotel-details/) |
-| [Expedia Hotel Search](#expedia-hotel-search) | Search Expedia for a destination and stay dates and get matching properties with nightly and total prices, guest ratings, review counts, neighborhoods, amenity highlights, refund options and photos. | $0.01 | [https://dataguru.cc/apis/expedia-hotel-search/](https://dataguru.cc/apis/expedia-hotel-search/) |
+| [Expedia Hotel Details](#expedia-hotel-details) | Get an Expedia property from its URL, including star rating, address and coordinates, guest rating and review count, description, amenities by category, policies and fees, nearby places, FAQs and photos. | $0.0055 | [https://dataguru.cc/apis/expedia-hotel-details/](https://dataguru.cc/apis/expedia-hotel-details/) |
+| [Expedia Hotel Search](#expedia-hotel-search) | Search Expedia for a destination and stay dates and get matching properties with nightly and total prices, guest ratings, review counts, neighborhoods, amenity highlights, refund options and photos. | $0.053 | [https://dataguru.cc/apis/expedia-hotel-search/](https://dataguru.cc/apis/expedia-hotel-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get an Expedia property from its URL, including star rating, address and coordinates, guest rating and review count, description, amenities by category, policies and fees, nearby places, FAQs and photos.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0055 per successful request ($5.50 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/expedia-hotel-details/
 - Documentation: https://dataguru.cc/documentation/expedia-hotel-details/
@@ -168,7 +168,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Expedia for a destination and stay dates and get matching properties with nightly and total prices, guest ratings, review counts, neighborhoods, amenity highlights, refund options and photos.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/search`
-- Price: $0.01 per request ($10.00 per 1,000)
+- Price: $0.053 per successful request ($53.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/expedia-hotel-search/
 - Documentation: https://dataguru.cc/documentation/expedia-hotel-search/

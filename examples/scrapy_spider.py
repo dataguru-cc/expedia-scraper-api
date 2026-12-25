@@ -1,8 +1,8 @@
 """Expedia scraper API: Scrapy spider example.
 
 Runs DataGuru's Expedia APIs and prints the JSON they return:
-  - Expedia Hotel Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Expedia Hotel Search: $0.01 per request ($10.00 per 1,000)
+  - Expedia Hotel Details: $0.0055 per successful request ($5.50 per 1,000)
+  - Expedia Hotel Search: $0.053 per successful request ($53.00 per 1,000)
 
 Setup:
     pip install -r requirements.txt
