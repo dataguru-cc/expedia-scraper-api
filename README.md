@@ -45,7 +45,7 @@ Get an Expedia property from its URL, including star rating, address and coordin
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/details`
 - Price: $0.0055 per successful request ($5.50 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/expedia-hotel-details/
 - Documentation: https://dataguru.cc/documentation/expedia-hotel-details/
 
@@ -169,7 +169,7 @@ Search Expedia for a destination and stay dates and get matching properties with
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/expedia/hotels/search`
 - Price: $0.053 per successful request ($53.00 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/expedia-hotel-search/
 - Documentation: https://dataguru.cc/documentation/expedia-hotel-search/
 
